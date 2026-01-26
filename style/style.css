@@ -1,0 +1,16 @@
+body {
+  color: yellow;
+}
+h1 {
+  color: blue; text-align: center;
+}
+
+h2 {
+  color: red; text-align: center;
+}
+h3 {
+  color: pink; text-align: center;
+}
+h4 {
+  color: orange; text-align: left;
+}
